@@ -1,0 +1,830 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-29T13:47:36.519Z",
+  "meshes": {
+    "room__bedroom-floor": {
+      "file": "room__bedroom-floor.pmesh.gz",
+      "rawBytes": 542556,
+      "gzipBytes": 84503,
+      "triCount": 6290,
+      "vertexCount": 3456
+    },
+    "room__wall-north": {
+      "file": "room__wall-north.pmesh.gz",
+      "rawBytes": 453944,
+      "gzipBytes": 72383,
+      "triCount": 4962,
+      "vertexCount": 3112
+    },
+    "room__wall-south": {
+      "file": "room__wall-south.pmesh.gz",
+      "rawBytes": 438032,
+      "gzipBytes": 69775,
+      "triCount": 4762,
+      "vertexCount": 3013
+    },
+    "room__wall-west": {
+      "file": "room__wall-west.pmesh.gz",
+      "rawBytes": 968176,
+      "gzipBytes": 183159,
+      "triCount": 9958,
+      "vertexCount": 7174
+    },
+    "room__wall-east": {
+      "file": "room__wall-east.pmesh.gz",
+      "rawBytes": 366000,
+      "gzipBytes": 58789,
+      "triCount": 3924,
+      "vertexCount": 2523
+    },
+    "room__window-view-night": {
+      "file": "room__window-view-night.pmesh.gz",
+      "rawBytes": 171500,
+      "gzipBytes": 28253,
+      "triCount": 1812,
+      "vertexCount": 1216
+    },
+    "room__window-view-sunset": {
+      "file": "room__window-view-sunset.pmesh.gz",
+      "rawBytes": 171464,
+      "gzipBytes": 28241,
+      "triCount": 1812,
+      "vertexCount": 1216
+    },
+    "room__window-view-day": {
+      "file": "room__window-view-day.pmesh.gz",
+      "rawBytes": 171468,
+      "gzipBytes": 28243,
+      "triCount": 1812,
+      "vertexCount": 1216
+    },
+    "room__desk-wall-board": {
+      "file": "room__desk-wall-board.pmesh.gz",
+      "rawBytes": 135284,
+      "gzipBytes": 26060,
+      "triCount": 1226,
+      "vertexCount": 927
+    },
+    "room__floating-bookshelf": {
+      "file": "room__floating-bookshelf.pmesh.gz",
+      "rawBytes": 111416,
+      "gzipBytes": 22135,
+      "triCount": 976,
+      "vertexCount": 772
+    },
+    "room__north-photo-wall": {
+      "file": "room__north-photo-wall.pmesh.gz",
+      "rawBytes": 105852,
+      "gzipBytes": 19603,
+      "triCount": 920,
+      "vertexCount": 707
+    },
+    "room__l-desk": {
+      "file": "room__l-desk.pmesh.gz",
+      "rawBytes": 318900,
+      "gzipBytes": 57355,
+      "triCount": 3140,
+      "vertexCount": 2315
+    },
+    "room__desk-chair": {
+      "file": "room__desk-chair.pmesh.gz",
+      "rawBytes": 197400,
+      "gzipBytes": 50645,
+      "triCount": 1800,
+      "vertexCount": 1478
+    },
+    "room__cream-bed": {
+      "file": "room__cream-bed.pmesh.gz",
+      "rawBytes": 709880,
+      "gzipBytes": 163827,
+      "triCount": 7210,
+      "vertexCount": 5324
+    },
+    "room__nightstand": {
+      "file": "room__nightstand.pmesh.gz",
+      "rawBytes": 113648,
+      "gzipBytes": 22295,
+      "triCount": 966,
+      "vertexCount": 807
+    },
+    "room__display-cabinet": {
+      "file": "room__display-cabinet.pmesh.gz",
+      "rawBytes": 822056,
+      "gzipBytes": 158583,
+      "triCount": 8564,
+      "vertexCount": 5808
+    },
+    "room__vanity-table": {
+      "file": "room__vanity-table.pmesh.gz",
+      "rawBytes": 361808,
+      "gzipBytes": 89561,
+      "triCount": 3532,
+      "vertexCount": 2684
+    },
+    "room__retro-fridge": {
+      "file": "room__retro-fridge.pmesh.gz",
+      "rawBytes": 396348,
+      "gzipBytes": 78075,
+      "triCount": 4128,
+      "vertexCount": 2838
+    },
+    "room__dining-table": {
+      "file": "room__dining-table.pmesh.gz",
+      "rawBytes": 199096,
+      "gzipBytes": 56545,
+      "triCount": 2172,
+      "vertexCount": 1448
+    },
+    "room__dining-chair-l": {
+      "file": "room__dining-chair-l.pmesh.gz",
+      "rawBytes": 120836,
+      "gzipBytes": 26192,
+      "triCount": 1086,
+      "vertexCount": 837
+    },
+    "room__coat-rack": {
+      "file": "room__coat-rack.pmesh.gz",
+      "rawBytes": 245368,
+      "gzipBytes": 84503,
+      "triCount": 2272,
+      "vertexCount": 1834
+    },
+    "room__desk-monitor": {
+      "file": "room__desk-monitor.pmesh.gz",
+      "rawBytes": 162456,
+      "gzipBytes": 32334,
+      "triCount": 1426,
+      "vertexCount": 1221
+    },
+    "room__travel-journal": {
+      "file": "room__travel-journal.pmesh.gz",
+      "rawBytes": 63932,
+      "gzipBytes": 11657,
+      "triCount": 452,
+      "vertexCount": 440
+    },
+    "room__bed-plushies": {
+      "file": "room__bed-plushies.pmesh.gz",
+      "rawBytes": 82188,
+      "gzipBytes": 31908,
+      "triCount": 706,
+      "vertexCount": 517
+    },
+    "room__retro-radio": {
+      "file": "room__retro-radio.pmesh.gz",
+      "rawBytes": 87580,
+      "gzipBytes": 24625,
+      "triCount": 708,
+      "vertexCount": 605
+    },
+    "room__night-lamp": {
+      "file": "room__night-lamp.pmesh.gz",
+      "rawBytes": 48748,
+      "gzipBytes": 17180,
+      "triCount": 432,
+      "vertexCount": 234
+    },
+    "room__vanity-jewelry": {
+      "file": "room__vanity-jewelry.pmesh.gz",
+      "rawBytes": 89188,
+      "gzipBytes": 22737,
+      "triCount": 724,
+      "vertexCount": 615
+    },
+    "room__table-flowers": {
+      "file": "room__table-flowers.pmesh.gz",
+      "rawBytes": 80624,
+      "gzipBytes": 33929,
+      "triCount": 700,
+      "vertexCount": 494
+    },
+    "room__table-treats": {
+      "file": "room__table-treats.pmesh.gz",
+      "rawBytes": 55376,
+      "gzipBytes": 18298,
+      "triCount": 378,
+      "vertexCount": 371
+    },
+    "room__plant-fridge": {
+      "file": "room__plant-fridge.pmesh.gz",
+      "rawBytes": 69736,
+      "gzipBytes": 29626,
+      "triCount": 748,
+      "vertexCount": 467
+    },
+    "mold__box": {
+      "file": "mold__box.pmesh.gz",
+      "rawBytes": 77536,
+      "gzipBytes": 18054,
+      "triCount": 740,
+      "vertexCount": 582
+    },
+    "mold__figurine": {
+      "file": "mold__figurine.pmesh.gz",
+      "rawBytes": 69224,
+      "gzipBytes": 25858,
+      "triCount": 608,
+      "vertexCount": 528
+    },
+    "mold__bottle": {
+      "file": "mold__bottle.pmesh.gz",
+      "rawBytes": 50608,
+      "gzipBytes": 15514,
+      "triCount": 476,
+      "vertexCount": 364
+    },
+    "mold__frame": {
+      "file": "mold__frame.pmesh.gz",
+      "rawBytes": 53548,
+      "gzipBytes": 9393,
+      "triCount": 458,
+      "vertexCount": 415
+    },
+    "mold__jewelry": {
+      "file": "mold__jewelry.pmesh.gz",
+      "rawBytes": 53356,
+      "gzipBytes": 11844,
+      "triCount": 470,
+      "vertexCount": 392
+    },
+    "mold__bead": {
+      "file": "mold__bead.pmesh.gz",
+      "rawBytes": 49036,
+      "gzipBytes": 9051,
+      "triCount": 428,
+      "vertexCount": 366
+    }
+  },
+  "molds": {
+    "box": "mold__box",
+    "figurine": "mold__figurine",
+    "bottle": "mold__bottle",
+    "frame": "mold__frame",
+    "jewelry": "mold__jewelry",
+    "bead": "mold__bead"
+  },
+  "cabinetSlots": [
+    {
+      "slotIndex": 0,
+      "label": "顶层左格",
+      "localPos": [
+        -5,
+        0.2,
+        17
+      ]
+    },
+    {
+      "slotIndex": 1,
+      "label": "顶层右格",
+      "localPos": [
+        5,
+        0.2,
+        17
+      ]
+    },
+    {
+      "slotIndex": 2,
+      "label": "中层左格",
+      "localPos": [
+        -5,
+        0.2,
+        10
+      ]
+    },
+    {
+      "slotIndex": 3,
+      "label": "中层右格",
+      "localPos": [
+        5,
+        0.2,
+        10
+      ]
+    },
+    {
+      "slotIndex": 4,
+      "label": "底层左格",
+      "localPos": [
+        -5,
+        0.2,
+        3
+      ]
+    },
+    {
+      "slotIndex": 5,
+      "label": "底层右格",
+      "localPos": [
+        5,
+        0.2,
+        3
+      ]
+    }
+  ],
+  "room": {
+    "bgHex": "#111724",
+    "defaultWidth": 188,
+    "defaultHeight": 156,
+    "paletteColorCount": 116,
+    "totalTris": 77808,
+    "uniqueTris": 75974,
+    "framingVol": {
+      "w": 80,
+      "l": 72,
+      "h": 35,
+      "rotationCenter": [
+        39.5,
+        35.5
+      ]
+    },
+    "placements": [
+      {
+        "id": 1,
+        "name": "bedroom-floor",
+        "kind": "sdf",
+        "meshKey": "room__bedroom-floor",
+        "pos": [
+          0,
+          0,
+          0.4998999834060669
+        ],
+        "yawOffset": 0,
+        "labelZh": "浅橡木地板与兔狐地毯",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 2,
+        "name": "wall-north",
+        "kind": "sdf",
+        "meshKey": "room__wall-north",
+        "pos": [
+          0,
+          -30.5,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "北墙（展示柜/梳妆台/冰箱侧）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 3,
+        "name": "wall-south",
+        "kind": "sdf",
+        "meshKey": "room__wall-south",
+        "pos": [
+          0,
+          30.5,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "南墙（自动藏墙）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 4,
+        "name": "wall-west",
+        "kind": "sdf",
+        "meshKey": "room__wall-west",
+        "pos": [
+          -34,
+          1.5,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "西墙（大观景窗）",
+        "layer": "structure",
+        "hotspot": "window",
+        "locked": true
+      },
+      {
+        "id": 5,
+        "name": "wall-east",
+        "kind": "sdf",
+        "meshKey": "room__wall-east",
+        "pos": [
+          34.5,
+          0,
+          3.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "东墙（自动藏墙）",
+        "layer": "structure",
+        "locked": true
+      },
+      {
+        "id": 6,
+        "name": "window-view-night",
+        "kind": "sdf",
+        "meshKey": "room__window-view-night",
+        "pos": [
+          -35,
+          -9,
+          11.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "观景窗 · 城市雪夜",
+        "layer": "wall-decor",
+        "hotspot": "window",
+        "attachToWall": "wall-west",
+        "locked": true,
+        "windowMode": "night"
+      },
+      {
+        "id": 7,
+        "name": "window-view-sunset",
+        "kind": "sdf",
+        "meshKey": "room__window-view-sunset",
+        "pos": [
+          -35,
+          -9,
+          11.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "观景窗 · 暖霞黄昏",
+        "layer": "wall-decor",
+        "hotspot": "window",
+        "attachToWall": "wall-west",
+        "locked": true,
+        "windowMode": "sunset"
+      },
+      {
+        "id": 8,
+        "name": "window-view-day",
+        "kind": "sdf",
+        "meshKey": "room__window-view-day",
+        "pos": [
+          -35,
+          -9,
+          11.499899983406067
+        ],
+        "yawOffset": 0,
+        "labelZh": "观景窗 · 晴朗白昼",
+        "layer": "wall-decor",
+        "hotspot": "window",
+        "attachToWall": "wall-west",
+        "locked": true,
+        "windowMode": "day"
+      },
+      {
+        "id": 9,
+        "name": "desk-wall-board",
+        "kind": "sdf",
+        "meshKey": "room__desk-wall-board",
+        "pos": [
+          -31.6,
+          18,
+          15.999799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "洞洞板与毛毡板",
+        "layer": "wall-decor",
+        "hotspot": "computer-desk",
+        "attachToWall": "wall-west"
+      },
+      {
+        "id": 10,
+        "name": "floating-bookshelf",
+        "kind": "sdf",
+        "meshKey": "room__floating-bookshelf",
+        "pos": [
+          -31.1,
+          14,
+          25.299799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "悬浮书架（互送书单）",
+        "layer": "wall-decor",
+        "hotspot": "bookshelf",
+        "attachToWall": "wall-west"
+      },
+      {
+        "id": 11,
+        "name": "north-photo-wall",
+        "kind": "sdf",
+        "meshKey": "room__north-photo-wall",
+        "pos": [
+          11,
+          -27.6,
+          21.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "照片墙与小黑板",
+        "layer": "wall-decor",
+        "hotspot": "vanity",
+        "attachToWall": "wall-north"
+      },
+      {
+        "id": 12,
+        "name": "l-desk",
+        "kind": "sdf",
+        "meshKey": "room__l-desk",
+        "pos": [
+          -25,
+          14.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "单人 L 型电脑桌",
+        "layer": "furniture",
+        "hotspot": "computer-desk"
+      },
+      {
+        "id": 13,
+        "name": "desk-chair",
+        "kind": "sdf",
+        "meshKey": "room__desk-chair",
+        "pos": [
+          -18.544663510874393,
+          13.79552020666134,
+          3.499799966812134
+        ],
+        "yawOffset": 0.3,
+        "labelZh": "奶油电脑椅",
+        "layer": "furniture"
+      },
+      {
+        "id": 14,
+        "name": "cream-bed",
+        "kind": "sdf",
+        "meshKey": "room__cream-bed",
+        "pos": [
+          -23.5,
+          -7.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "雾霾蓝夏凉被双人床",
+        "layer": "furniture",
+        "hotspot": "bed"
+      },
+      {
+        "id": 15,
+        "name": "nightstand",
+        "kind": "sdf",
+        "meshKey": "room__nightstand",
+        "pos": [
+          -29,
+          -22,
+          4.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "床头柜",
+        "layer": "furniture",
+        "hotspot": "radio"
+      },
+      {
+        "id": 16,
+        "name": "display-cabinet",
+        "kind": "sdf",
+        "meshKey": "room__display-cabinet",
+        "pos": [
+          -12,
+          -25.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "双列 6 格手办展示柜",
+        "layer": "furniture",
+        "hotspot": "display-cabinet"
+      },
+      {
+        "id": 17,
+        "name": "vanity-table",
+        "kind": "sdf",
+        "meshKey": "room__vanity-table",
+        "pos": [
+          10,
+          -25,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "带灯圆镜小梳妆台",
+        "layer": "furniture",
+        "hotspot": "vanity"
+      },
+      {
+        "id": 18,
+        "name": "retro-fridge",
+        "kind": "sdf",
+        "meshKey": "room__retro-fridge",
+        "pos": [
+          25.5,
+          -23.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "奶油白复古小冰箱",
+        "layer": "furniture",
+        "hotspot": "fridge-food"
+      },
+      {
+        "id": 19,
+        "name": "dining-table",
+        "kind": "sdf",
+        "meshKey": "room__dining-table",
+        "pos": [
+          18,
+          14.5,
+          3.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "两人小圆餐桌",
+        "layer": "furniture",
+        "hotspot": "fridge-food"
+      },
+      {
+        "id": 20,
+        "name": "dining-chair-l",
+        "kind": "sdf",
+        "meshKey": "room__dining-chair-l",
+        "pos": [
+          10.3,
+          14.5,
+          6.499800086021423
+        ],
+        "yawOffset": 0,
+        "labelZh": "餐椅（左）",
+        "layer": "furniture"
+      },
+      {
+        "id": 21,
+        "name": "dining-chair-r",
+        "kind": "sdf",
+        "meshKey": "room__dining-chair-l",
+        "pos": [
+          25.7,
+          14.5,
+          6.499800086021423
+        ],
+        "yawOffset": 3.141592653589793,
+        "labelZh": "餐椅（右）",
+        "layer": "furniture"
+      },
+      {
+        "id": 22,
+        "name": "coat-rack",
+        "kind": "sdf",
+        "meshKey": "room__coat-rack",
+        "pos": [
+          -3.1237019796272616,
+          20.984456210855324,
+          3.499799966812134
+        ],
+        "yawOffset": 0.25,
+        "labelZh": "原木衣帽架（大伞/小背包/帽子）",
+        "layer": "furniture",
+        "hotspot": "coat-rack"
+      },
+      {
+        "id": 23,
+        "name": "desk-monitor",
+        "kind": "sdf",
+        "meshKey": "room__desk-monitor",
+        "pos": [
+          -28.5,
+          14.5,
+          10.999799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "电脑与屏幕挂灯（聊天记录）",
+        "layer": "prop",
+        "hotspot": "computer-desk"
+      },
+      {
+        "id": 24,
+        "name": "travel-journal",
+        "kind": "sdf",
+        "meshKey": "room__travel-journal",
+        "pos": [
+          -17.5,
+          20.5,
+          10.999799966812134
+        ],
+        "yawOffset": 0.15,
+        "labelZh": "桌上手账本（城市足迹与手写信）",
+        "layer": "prop",
+        "hotspot": "travel-journal"
+      },
+      {
+        "id": 25,
+        "name": "bed-plushies",
+        "kind": "sdf",
+        "meshKey": "room__bed-plushies",
+        "pos": [
+          -27.2,
+          -7.5,
+          8.759620141983032
+        ],
+        "yawOffset": 0,
+        "labelZh": "小兔与小狐狸毛绒玩偶",
+        "layer": "prop",
+        "hotspot": "bed"
+      },
+      {
+        "id": 26,
+        "name": "retro-radio",
+        "kind": "sdf",
+        "meshKey": "room__retro-radio",
+        "pos": [
+          -28.30561446103198,
+          -23.4252809337632,
+          9.499799966812134
+        ],
+        "yawOffset": 0.15,
+        "labelZh": "复古小收音机（短音频）",
+        "layer": "prop",
+        "hotspot": "radio"
+      },
+      {
+        "id": 27,
+        "name": "night-lamp",
+        "kind": "sdf",
+        "meshKey": "room__night-lamp",
+        "pos": [
+          -28.5,
+          -19.2,
+          9.499799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "球形暖黄小夜灯",
+        "layer": "prop",
+        "hotspot": "radio"
+      },
+      {
+        "id": 28,
+        "name": "vanity-jewelry",
+        "kind": "sdf",
+        "meshKey": "room__vanity-jewelry",
+        "pos": [
+          8.5,
+          -24.6,
+          11.011052250862122
+        ],
+        "yawOffset": 0,
+        "labelZh": "多层透明首饰盒与香水",
+        "layer": "prop",
+        "hotspot": "vanity"
+      },
+      {
+        "id": 29,
+        "name": "table-flowers",
+        "kind": "sdf",
+        "meshKey": "room__table-flowers",
+        "pos": [
+          18,
+          12.7,
+          10.999799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "餐桌鲜花花瓶（鲜花彩蛋）",
+        "layer": "prop",
+        "hotspot": "flowers"
+      },
+      {
+        "id": 30,
+        "name": "table-treats",
+        "kind": "sdf",
+        "meshKey": "room__table-treats",
+        "pos": [
+          18,
+          16,
+          10.999799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "餐桌小蛋糕与茶杯（美食记录）",
+        "layer": "prop",
+        "hotspot": "fridge-food"
+      },
+      {
+        "id": 31,
+        "name": "plant-fridge",
+        "kind": "sdf",
+        "meshKey": "room__plant-fridge",
+        "pos": [
+          27.765821325847117,
+          -23.84476033184423,
+          19.999799966812134
+        ],
+        "yawOffset": 0.4,
+        "labelZh": "冰箱顶垂藤小盆栽",
+        "layer": "prop"
+      },
+      {
+        "id": 32,
+        "name": "plant-desk",
+        "kind": "sdf",
+        "meshKey": "room__plant-fridge",
+        "pos": [
+          -28.45719675980217,
+          22.959262809314467,
+          10.999799966812134
+        ],
+        "yawOffset": -0.5,
+        "labelZh": "桌面小绿植",
+        "layer": "prop",
+        "scale": 0.8
+      }
+    ]
+  }
+}

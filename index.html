@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#111724" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>双人像素纪念卧室 · Memory Bedroom</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <style>
+      :root, [data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #111724;
+        --panel: rgba(20, 27, 42, 0.88);
+        --panel-strong: rgba(17, 23, 36, 0.97);
+        --chip: rgba(255, 244, 224, 0.08);
+        --chip-hover: rgba(255, 244, 224, 0.15);
+        --border: rgba(255, 232, 198, 0.15);
+        --ink: #f7efe2;
+        --ink-soft: #d9cebc;
+        --muted: #98938a;
+        --accent: #ffd070;
+        --accent-soft: rgba(255, 208, 112, 0.18);
+        --accent-ink: #ffecb8;
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.48);
+      }
+      [data-theme="light"] {
+        color-scheme: light;
+        --bg: #f2eadc;
+        --panel: rgba(252, 247, 238, 0.9);
+        --panel-strong: rgba(255, 252, 246, 0.98);
+        --chip: rgba(74, 52, 34, 0.07);
+        --chip-hover: rgba(74, 52, 34, 0.13);
+        --border: rgba(102, 71, 46, 0.15);
+        --ink: #2c2017;
+        --ink-soft: #4e3b2e;
+        --muted: #7d6d5f;
+        --accent: #c77a22;
+        --accent-soft: rgba(199, 122, 34, 0.14);
+        --accent-ink: #8a4e0c;
+        --shadow: 0 14px 36px rgba(44, 32, 23, 0.14);
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        overscroll-behavior: none;
+        background: var(--bg);
+        color: var(--ink);
+        font: 13px/1.45 "Microsoft YaHei UI", "PingFang SC", system-ui, -apple-system, sans-serif;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+        user-select: none;
+        touch-action: manipulation;
+      }
+      button, input, select, textarea { font: inherit; color: inherit; }
+      button { cursor: pointer; }
+
+      .glass {
+        background: var(--panel);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+      .glass-strong {
+        background: var(--panel-strong);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+      .debug-only { display: none !important; }
+      html[data-debug="1"] .debug-only { display: block !important; }
+
+      #app { position: fixed; inset: 0; overflow: hidden; background: var(--bg); transition: background-color 220ms ease; }
+      #stage {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        touch-action: none;
+      }
+      #room-canvas {
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+        cursor: grab;
+        will-change: transform;
+      }
+      #room-canvas:active { cursor: grabbing; }
+
+      #topbar {
+        position: fixed;
+        top: max(12px, env(safe-area-inset-top));
+        left: 12px;
+        right: 12px;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        pointer-events: none;
+      }
+      #topbar > * { pointer-events: auto; }
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        height: 36px;
+        padding: 0 12px 0 10px;
+        border-radius: 999px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .brand-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 10px var(--accent);
+      }
+      .brand-title { font-weight: 700; font-size: 13px; }
+      .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+      .pill-btn {
+        height: 36px;
+        padding: 0 11px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--panel);
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .pill-btn[aria-pressed="true"] {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+        color: var(--accent-ink);
+      }
+
+      #perf-pill {
+        position: fixed;
+        top: calc(max(12px, env(safe-area-inset-top)) + 44px);
+        left: 12px;
+        z-index: 19;
+        padding: 6px 10px;
+        border-radius: 10px;
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 11px;
+        color: var(--accent-ink);
+      }
+
+      #dock {
+        position: fixed;
+        left: 50%;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 10px;
+        border-radius: 999px;
+        max-width: calc(100vw - 16px);
+        overflow-x: auto;
+        scrollbar-width: none;
+        white-space: nowrap;
+      }
+      #dock::-webkit-scrollbar { display: none; }
+      .seg {
+        display: inline-flex;
+        padding: 2px;
+        border-radius: 999px;
+        background: var(--chip);
+        border: 1px solid var(--border);
+      }
+      .seg button, .chip-btn {
+        height: 28px;
+        padding: 0 9px;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        background: transparent;
+        font-size: 12px;
+      }
+      .chip-btn { background: var(--chip); border-color: var(--border); }
+      .seg button[aria-pressed="true"], .chip-btn[aria-pressed="true"] {
+        background: var(--accent-soft);
+        border-color: var(--accent);
+        color: var(--accent-ink);
+      }
+
+      #modal-scrim {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(6, 10, 18, 0.66);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 14px;
+      }
+      #modal-scrim.open { display: flex; }
+      #modal-card {
+        width: min(460px, 100%);
+        max-height: 85vh;
+        max-height: 85dvh;
+        border-radius: 20px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+        padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .modal-title { margin: 0; font-size: 17px; font-weight: 700; }
+      .close-btn {
+        width: 30px; height: 30px; border-radius: 999px; border: 1px solid var(--border);
+        background: var(--chip); flex-shrink: 0;
+      }
+      .field {
+        width: 100%;
+        padding: 9px 11px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--chip);
+        user-select: text;
+      }
+      .btn-primary {
+        height: 36px;
+        padding: 0 14px;
+        border-radius: 10px;
+        border: 1px solid var(--accent);
+        background: var(--accent-soft);
+        color: var(--accent-ink);
+        font-weight: 600;
+      }
+      .btn-subtle {
+        height: 32px;
+        padding: 0 11px;
+        border-radius: 9px;
+        border: 1px solid var(--border);
+        background: var(--chip);
+        font-size: 12px;
+      }
+      .slot-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 11px;
+        border: 1px solid var(--border);
+        background: var(--chip);
+      }
+      .msg-box {
+        padding: 9px 11px;
+        border-radius: 10px;
+        background: var(--chip);
+        border: 1px solid var(--border);
+        font-size: 12.5px;
+      }
+      .muted { color: var(--muted); font-size: 12px; }
+      #loading {
+        position: fixed;
+        top: 50%; left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 60;
+        padding: 11px 20px;
+        border-radius: 999px;
+        font-weight: 600;
+        display: none;
+      }
+      #loading.show { display: block; }
+      #toast {
+        position: fixed;
+        left: 50%;
+        top: calc(max(12px, env(safe-area-inset-top)) + 48px);
+        transform: translateX(-50%);
+        z-index: 55;
+        padding: 7px 14px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--accent-ink);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 160ms ease;
+      }
+      #toast.show { opacity: 1; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-Fp4z3PCc.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <main id="stage" aria-label="暖米黄现代奶油风纪念卧室">
+        <canvas id="room-canvas" width="282" height="234"></canvas>
+      </main>
+
+      <header id="topbar">
+        <div class="brand-pill glass">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">像素纪念卧室</span>
+        </div>
+        <div class="top-actions">
+          <button id="window-btn" class="pill-btn" type="button" title="点击或直接点窗户切换窗景">雪夜</button>
+          <button id="vault-btn" class="pill-btn" type="button">口令/同步</button>
+          <button id="theme-btn" class="pill-btn" type="button">日光</button>
+        </div>
+      </header>
+
+      <div id="perf-pill" class="glass debug-only"></div>
+      <div id="toast" class="glass-strong" role="status"></div>
+
+      <nav id="dock" class="glass" aria-label="视图控制">
+        <div class="seg" role="group" aria-label="像素密度">
+          <button class="density-btn" type="button" data-density="1" aria-pressed="false">1.0×</button>
+          <button class="density-btn" type="button" data-density="1.5" aria-pressed="true">1.5×</button>
+          <button class="density-btn" type="button" data-density="2" aria-pressed="false">2.0×</button>
+        </div>
+        <div class="seg" role="group" aria-label="画面缩放">
+          <button id="zoom-out" type="button">−</button>
+          <button id="zoom-readout" type="button">自动</button>
+          <button id="zoom-in" type="button">＋</button>
+        </div>
+        <button id="cutaway-btn" class="chip-btn" type="button" aria-pressed="true">自动藏墙</button>
+        <button id="reset-view" class="chip-btn" type="button">重置</button>
+      </nav>
+
+      <div id="modal-scrim" role="dialog" aria-modal="true">
+        <section id="modal-card" class="glass-strong"></section>
+      </div>
+
+      <div id="loading" class="glass-strong show">正在加载暖米黄小卧室…</div>
+    </div>
+  </body>
+</html>

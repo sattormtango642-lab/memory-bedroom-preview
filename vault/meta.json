@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "kdf": "PBKDF2-SHA256",
+  "cipher": "AES-256-GCM",
+  "iterations": 310000,
+  "saltBase64": "sK489QdiOgh9yj7L3FwPPg==",
+  "indexFile": "index.enc",
+  "mediaCount": 1,
+  "hasSyncConfig": true
+}

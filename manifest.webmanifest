@@ -1,0 +1,11 @@
+{
+  "name": "暖米黄像素纪念卧室",
+  "short_name": "纪念小屋",
+  "description": "双人 3D 像素现代奶油风纪念小卧室",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111724",
+  "theme_color": "#111724"
+}
