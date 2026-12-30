@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <meta name="format-detection" content="telephone=no" />
-    <meta name="theme-color" content="#111724" />
+    <meta name="theme-color" content="#0f1522" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>双人像素纪念卧室 · Memory Bedroom</title>
@@ -12,34 +12,50 @@
     <style>
       :root, [data-theme="dark"] {
         color-scheme: dark;
-        --bg: #111724;
+        --bg: #0f1522;
         --panel: rgba(20, 27, 42, 0.88);
         --panel-strong: rgba(17, 23, 36, 0.97);
         --chip: rgba(255, 244, 224, 0.08);
         --chip-hover: rgba(255, 244, 224, 0.15);
         --border: rgba(255, 232, 198, 0.15);
-        --ink: #f7efe2;
-        --ink-soft: #d9cebc;
+        --ink: #f2eadc;
+        --ink-soft: #d4c9b8;
         --muted: #98938a;
-        --accent: #ffd070;
-        --accent-soft: rgba(255, 208, 112, 0.18);
-        --accent-ink: #ffecb8;
+        --accent: #f0c269;
+        --accent-soft: rgba(240, 194, 105, 0.18);
+        --accent-ink: #fae4b4;
         --shadow: 0 16px 40px rgba(0, 0, 0, 0.48);
+      }
+      [data-theme="sunset"] {
+        color-scheme: dark;
+        --bg: #1c1826;
+        --panel: rgba(34, 26, 44, 0.88);
+        --panel-strong: rgba(28, 21, 38, 0.97);
+        --chip: rgba(255, 234, 214, 0.09);
+        --chip-hover: rgba(255, 234, 214, 0.16);
+        --border: rgba(255, 214, 186, 0.18);
+        --ink: #f5ebe0;
+        --ink-soft: #dbccbe;
+        --muted: #a69596;
+        --accent: #f0a469;
+        --accent-soft: rgba(240, 164, 105, 0.2);
+        --accent-ink: #ffdcb8;
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
       }
       [data-theme="light"] {
         color-scheme: light;
-        --bg: #f2eadc;
-        --panel: rgba(252, 247, 238, 0.9);
-        --panel-strong: rgba(255, 252, 246, 0.98);
+        --bg: #e8dfd1;
+        --panel: rgba(248, 242, 232, 0.9);
+        --panel-strong: rgba(252, 248, 240, 0.98);
         --chip: rgba(74, 52, 34, 0.07);
         --chip-hover: rgba(74, 52, 34, 0.13);
-        --border: rgba(102, 71, 46, 0.15);
+        --border: rgba(102, 71, 46, 0.16);
         --ink: #2c2017;
         --ink-soft: #4e3b2e;
-        --muted: #7d6d5f;
-        --accent: #c77a22;
-        --accent-soft: rgba(199, 122, 34, 0.14);
-        --accent-ink: #8a4e0c;
+        --muted: #78695c;
+        --accent: #b86f1e;
+        --accent-soft: rgba(184, 111, 30, 0.15);
+        --accent-ink: #7d470c;
         --shadow: 0 14px 36px rgba(44, 32, 23, 0.14);
       }
 
@@ -65,15 +81,15 @@
 
       .glass {
         background: var(--panel);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
         border: 1px solid var(--border);
         box-shadow: var(--shadow);
       }
       .glass-strong {
         background: var(--panel-strong);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
         border: 1px solid var(--border);
         box-shadow: var(--shadow);
       }
@@ -132,7 +148,7 @@
       .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
       .pill-btn {
         height: 36px;
-        padding: 0 11px;
+        padding: 0 12px;
         border-radius: 999px;
         border: 1px solid var(--border);
         background: var(--panel);
@@ -143,22 +159,20 @@
         align-items: center;
         gap: 5px;
       }
-      .pill-btn[aria-pressed="true"] {
-        border-color: var(--accent);
-        background: var(--accent-soft);
-        color: var(--accent-ink);
-      }
 
       #perf-pill {
         position: fixed;
         top: calc(max(12px, env(safe-area-inset-top)) + 44px);
         left: 12px;
         z-index: 19;
-        padding: 6px 10px;
-        border-radius: 10px;
+        padding: 7px 11px;
+        border-radius: 11px;
         font-family: ui-monospace, Consolas, monospace;
         font-size: 11px;
+        line-height: 1.5;
         color: var(--accent-ink);
+        white-space: pre-line;
+        max-width: calc(100vw - 24px);
       }
 
       #dock {
@@ -187,7 +201,7 @@
       }
       .seg button, .chip-btn {
         height: 28px;
-        padding: 0 9px;
+        padding: 0 10px;
         border-radius: 999px;
         border: 1px solid transparent;
         background: transparent;
@@ -301,29 +315,30 @@
       }
       #toast.show { opacity: 1; }
     </style>
-    <script type="module" crossorigin src="./assets/index-Fp4z3PCc.js"></script>
+    <script type="module" crossorigin src="./assets/index-b2gjhuiu.js"></script>
   </head>
   <body>
     <div id="app">
-      <main id="stage" aria-label="暖米黄现代奶油风纪念卧室">
-        <canvas id="room-canvas" width="282" height="234"></canvas>
+      <main id="stage" aria-label="L 型双墙暖米黄纪念卧室">
+        <canvas id="room-canvas" width="336" height="288"></canvas>
       </main>
 
+      <!-- 极简顶栏（已合并去重为单个白昼/黄昏/雪夜循环状态按钮） -->
       <header id="topbar">
         <div class="brand-pill glass">
           <span class="brand-dot" aria-hidden="true"></span>
           <span class="brand-title">像素纪念卧室</span>
         </div>
         <div class="top-actions">
-          <button id="window-btn" class="pill-btn" type="button" title="点击或直接点窗户切换窗景">雪夜</button>
+          <button id="ambient-btn" class="pill-btn" type="button" title="点击或点观景窗循环切换白昼/黄昏/雪夜">雪夜</button>
           <button id="vault-btn" class="pill-btn" type="button">口令/同步</button>
-          <button id="theme-btn" class="pill-btn" type="button">日光</button>
         </div>
       </header>
 
       <div id="perf-pill" class="glass debug-only"></div>
       <div id="toast" class="glass-strong" role="status"></div>
 
+      <!-- 底部控制坞（已移除自动藏墙按钮，保留三档手动像素密度 + 缩放 + 重置） -->
       <nav id="dock" class="glass" aria-label="视图控制">
         <div class="seg" role="group" aria-label="像素密度">
           <button class="density-btn" type="button" data-density="1" aria-pressed="false">1.0×</button>
@@ -335,7 +350,6 @@
           <button id="zoom-readout" type="button">自动</button>
           <button id="zoom-in" type="button">＋</button>
         </div>
-        <button id="cutaway-btn" class="chip-btn" type="button" aria-pressed="true">自动藏墙</button>
         <button id="reset-view" class="chip-btn" type="button">重置</button>
       </nav>
 
