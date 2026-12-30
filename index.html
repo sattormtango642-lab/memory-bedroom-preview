@@ -315,7 +315,7 @@
       }
       #toast.show { opacity: 1; }
     </style>
-    <script type="module" crossorigin src="./assets/index-BXB2Z3_j.js"></script>
+    <script type="module" crossorigin src="./assets/index-CsADts1J.js"></script>
   </head>
   <body>
     <div id="app">
@@ -337,8 +337,13 @@
 
       <div id="perf-pill" class="glass debug-only">
         <div id="perf-text"></div>
-        <label style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;cursor:pointer;color:var(--ink-soft);">
-          <input id="draft-toggle" type="checkbox" checked /> 拖拽时降为 1.0×（默认开启，松手 150ms 补精渲）
+        <label style="display:inline-flex;align-items:center;gap:6px;margin-top:5px;color:var(--ink-soft);">
+          拖拽策略：
+          <select id="drag-strategy" class="field" style="width:auto;padding:2px 6px;font-size:11px;">
+            <option value="keep-res-no-shadow" selected>保分辨率仅关阴影 (推荐)</option>
+            <option value="downscale-1x">降 1.0× 关阴影</option>
+            <option value="off">全质量满血</option>
+          </select>
         </label>
       </div>
       <div id="toast" class="glass-strong" role="status"></div>
