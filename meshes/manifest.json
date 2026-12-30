@@ -1,277 +1,300 @@
 {
-  "version": 2,
-  "generatedAt": "2026-12-30T08:05:28.454Z",
+  "version": 3,
+  "generatedAt": "2026-12-30T09:42:00.642Z",
   "meshes": {
     "room__bedroom-floor": {
       "file": "room__bedroom-floor.pmesh.gz",
-      "rawBytes": 270692,
-      "gzipBytes": 44054,
-      "triCount": 2874,
-      "vertexCount": 1633
+      "rawBytes": 354060,
+      "gzipBytes": 57682,
+      "triCount": 3712,
+      "vertexCount": 2061
     },
     "room__wall-north": {
       "file": "room__wall-north.pmesh.gz",
-      "rawBytes": 117484,
-      "gzipBytes": 21023,
+      "rawBytes": 125512,
+      "gzipBytes": 22594,
       "triCount": 1102,
       "vertexCount": 742
     },
     "room__wall-west": {
       "file": "room__wall-west.pmesh.gz",
-      "rawBytes": 379868,
-      "gzipBytes": 79820,
-      "triCount": 3740,
-      "vertexCount": 2709
+      "rawBytes": 568008,
+      "gzipBytes": 115677,
+      "triCount": 5538,
+      "vertexCount": 4111
     },
     "room__window-view-night": {
       "file": "room__window-view-night.pmesh.gz",
-      "rawBytes": 28972,
-      "gzipBytes": 5684,
+      "rawBytes": 37004,
+      "gzipBytes": 7229,
       "triCount": 164,
       "vertexCount": 136
     },
     "room__window-view-sunset": {
       "file": "room__window-view-sunset.pmesh.gz",
-      "rawBytes": 28980,
-      "gzipBytes": 5667,
+      "rawBytes": 37008,
+      "gzipBytes": 7203,
       "triCount": 164,
       "vertexCount": 136
     },
     "room__window-view-day": {
       "file": "room__window-view-day.pmesh.gz",
-      "rawBytes": 28964,
-      "gzipBytes": 5658,
+      "rawBytes": 36992,
+      "gzipBytes": 7199,
       "triCount": 164,
       "vertexCount": 136
     },
-    "room__desk-wall-board": {
-      "file": "room__desk-wall-board.pmesh.gz",
-      "rawBytes": 185592,
-      "gzipBytes": 32624,
-      "triCount": 1750,
-      "vertexCount": 1311
+    "room__pegboard-perler": {
+      "file": "room__pegboard-perler.pmesh.gz",
+      "rawBytes": 112900,
+      "gzipBytes": 21048,
+      "triCount": 920,
+      "vertexCount": 712
+    },
+    "room__corkboard-notes": {
+      "file": "room__corkboard-notes.pmesh.gz",
+      "rawBytes": 113952,
+      "gzipBytes": 21656,
+      "triCount": 876,
+      "vertexCount": 722
     },
     "room__floating-bookshelf": {
       "file": "room__floating-bookshelf.pmesh.gz",
-      "rawBytes": 157464,
-      "gzipBytes": 37708,
+      "rawBytes": 165484,
+      "gzipBytes": 39422,
       "triCount": 1428,
       "vertexCount": 1094
     },
-    "room__vanity-wall-shelves": {
-      "file": "room__vanity-wall-shelves.pmesh.gz",
-      "rawBytes": 145888,
-      "gzipBytes": 36008,
-      "triCount": 1284,
-      "vertexCount": 1051
+    "room__footprint-map-wall": {
+      "file": "room__footprint-map-wall.pmesh.gz",
+      "rawBytes": 65284,
+      "gzipBytes": 11818,
+      "triCount": 454,
+      "vertexCount": 347
     },
-    "room__map-and-photo-wall": {
-      "file": "room__map-and-photo-wall.pmesh.gz",
-      "rawBytes": 171996,
-      "gzipBytes": 31438,
-      "triCount": 1412,
-      "vertexCount": 1298
+    "room__photo-grid-wall": {
+      "file": "room__photo-grid-wall.pmesh.gz",
+      "rawBytes": 156808,
+      "gzipBytes": 30899,
+      "triCount": 1128,
+      "vertexCount": 1144
     },
     "room__l-desk": {
       "file": "room__l-desk.pmesh.gz",
-      "rawBytes": 122532,
-      "gzipBytes": 24746,
-      "triCount": 1070,
-      "vertexCount": 853
+      "rawBytes": 133396,
+      "gzipBytes": 27852,
+      "triCount": 1112,
+      "vertexCount": 854
     },
     "room__desk-chair": {
       "file": "room__desk-chair.pmesh.gz",
-      "rawBytes": 92128,
-      "gzipBytes": 21737,
-      "triCount": 754,
-      "vertexCount": 638
+      "rawBytes": 117668,
+      "gzipBytes": 26285,
+      "triCount": 944,
+      "vertexCount": 768
     },
     "room__cream-bed": {
       "file": "room__cream-bed.pmesh.gz",
-      "rawBytes": 499684,
-      "gzipBytes": 101286,
-      "triCount": 4880,
-      "vertexCount": 3785
+      "rawBytes": 671476,
+      "gzipBytes": 129274,
+      "triCount": 6704,
+      "vertexCount": 4930
     },
     "room__nightstand": {
       "file": "room__nightstand.pmesh.gz",
-      "rawBytes": 96480,
-      "gzipBytes": 17586,
-      "triCount": 738,
-      "vertexCount": 701
+      "rawBytes": 135564,
+      "gzipBytes": 24687,
+      "triCount": 1106,
+      "vertexCount": 893
     },
     "room__display-cabinet": {
       "file": "room__display-cabinet.pmesh.gz",
-      "rawBytes": 438988,
-      "gzipBytes": 88340,
-      "triCount": 4390,
-      "vertexCount": 3060
+      "rawBytes": 746888,
+      "gzipBytes": 162141,
+      "triCount": 7172,
+      "vertexCount": 5494
     },
     "room__vanity-table": {
       "file": "room__vanity-table.pmesh.gz",
-      "rawBytes": 224444,
-      "gzipBytes": 55876,
-      "triCount": 1936,
-      "vertexCount": 1726
+      "rawBytes": 280036,
+      "gzipBytes": 69079,
+      "triCount": 2520,
+      "vertexCount": 2012
     },
     "room__retro-fridge": {
       "file": "room__retro-fridge.pmesh.gz",
-      "rawBytes": 134400,
-      "gzipBytes": 24894,
-      "triCount": 1158,
-      "vertexCount": 936
+      "rawBytes": 348000,
+      "gzipBytes": 57975,
+      "triCount": 3458,
+      "vertexCount": 2439
     },
     "room__dining-table": {
       "file": "room__dining-table.pmesh.gz",
-      "rawBytes": 168776,
-      "gzipBytes": 50290,
+      "rawBytes": 176800,
+      "gzipBytes": 51865,
       "triCount": 1654,
       "vertexCount": 1169
     },
     "room__dining-chair-l": {
       "file": "room__dining-chair-l.pmesh.gz",
-      "rawBytes": 56040,
-      "gzipBytes": 12984,
+      "rawBytes": 64068,
+      "gzipBytes": 14629,
       "triCount": 406,
       "vertexCount": 347
     },
     "room__entry-bench-rack": {
       "file": "room__entry-bench-rack.pmesh.gz",
-      "rawBytes": 304504,
-      "gzipBytes": 71062,
-      "triCount": 2766,
-      "vertexCount": 2334
+      "rawBytes": 584984,
+      "gzipBytes": 147203,
+      "triCount": 5484,
+      "vertexCount": 4393
     },
     "room__woven-basket": {
       "file": "room__woven-basket.pmesh.gz",
-      "rawBytes": 145908,
-      "gzipBytes": 42851,
-      "triCount": 1326,
-      "vertexCount": 1052
+      "rawBytes": 228732,
+      "gzipBytes": 72339,
+      "triCount": 1962,
+      "vertexCount": 1684
     },
     "room__desk-monitor": {
       "file": "room__desk-monitor.pmesh.gz",
-      "rawBytes": 157428,
-      "gzipBytes": 31055,
-      "triCount": 1376,
-      "vertexCount": 1168
+      "rawBytes": 158740,
+      "gzipBytes": 31835,
+      "triCount": 1296,
+      "vertexCount": 1114
     },
     "room__desk-switch-set": {
       "file": "room__desk-switch-set.pmesh.gz",
-      "rawBytes": 86348,
-      "gzipBytes": 16688,
+      "rawBytes": 94364,
+      "gzipBytes": 18337,
       "triCount": 668,
       "vertexCount": 610
     },
     "room__travel-journal": {
       "file": "room__travel-journal.pmesh.gz",
-      "rawBytes": 60912,
-      "gzipBytes": 11233,
+      "rawBytes": 68924,
+      "gzipBytes": 12859,
       "triCount": 420,
       "vertexCount": 406
     },
     "room__windowsill-decor": {
       "file": "room__windowsill-decor.pmesh.gz",
-      "rawBytes": 58016,
-      "gzipBytes": 20463,
+      "rawBytes": 60896,
+      "gzipBytes": 21450,
       "triCount": 608,
       "vertexCount": 392
     },
     "room__bed-plushies": {
       "file": "room__bed-plushies.pmesh.gz",
-      "rawBytes": 82984,
-      "gzipBytes": 31551,
-      "triCount": 702,
-      "vertexCount": 515
+      "rawBytes": 89752,
+      "gzipBytes": 32900,
+      "triCount": 680,
+      "vertexCount": 506
     },
     "room__retro-radio": {
       "file": "room__retro-radio.pmesh.gz",
-      "rawBytes": 68924,
-      "gzipBytes": 21085,
-      "triCount": 548,
-      "vertexCount": 439
+      "rawBytes": 99060,
+      "gzipBytes": 26005,
+      "triCount": 678,
+      "vertexCount": 615
     },
     "room__night-lamp": {
       "file": "room__night-lamp.pmesh.gz",
-      "rawBytes": 45512,
-      "gzipBytes": 15415,
-      "triCount": 352,
-      "vertexCount": 250
+      "rawBytes": 59616,
+      "gzipBytes": 18214,
+      "triCount": 432,
+      "vertexCount": 282
     },
     "room__vanity-jewelry": {
       "file": "room__vanity-jewelry.pmesh.gz",
-      "rawBytes": 79628,
-      "gzipBytes": 20625,
+      "rawBytes": 87652,
+      "gzipBytes": 22208,
       "triCount": 604,
       "vertexCount": 545
     },
-    "room__table-flowers": {
-      "file": "room__table-flowers.pmesh.gz",
-      "rawBytes": 80708,
-      "gzipBytes": 31376,
-      "triCount": 620,
-      "vertexCount": 532
+    "room__kraft-bouquet": {
+      "file": "room__kraft-bouquet.pmesh.gz",
+      "rawBytes": 146332,
+      "gzipBytes": 61392,
+      "triCount": 1178,
+      "vertexCount": 970
     },
     "room__table-treats": {
       "file": "room__table-treats.pmesh.gz",
-      "rawBytes": 72704,
-      "gzipBytes": 24359,
-      "triCount": 462,
-      "vertexCount": 544
+      "rawBytes": 88412,
+      "gzipBytes": 29805,
+      "triCount": 516,
+      "vertexCount": 617
     },
-    "room__plant-fridge": {
-      "file": "room__plant-fridge.pmesh.gz",
-      "rawBytes": 32736,
-      "gzipBytes": 10207,
+    "room__plant-desk": {
+      "file": "room__plant-desk.pmesh.gz",
+      "rawBytes": 35608,
+      "gzipBytes": 11250,
       "triCount": 188,
       "vertexCount": 303
     },
-    "mold__box": {
-      "file": "mold__box.pmesh.gz",
-      "rawBytes": 80580,
-      "gzipBytes": 18116,
+    "mold__solo": {
+      "file": "mold__solo.pmesh.gz",
+      "rawBytes": 88044,
+      "gzipBytes": 33064,
       "triCount": 652,
-      "vertexCount": 674
+      "vertexCount": 730
+    },
+    "mold__riser": {
+      "file": "mold__riser.pmesh.gz",
+      "rawBytes": 107176,
+      "gzipBytes": 36691,
+      "triCount": 946,
+      "vertexCount": 795
     },
     "mold__figurine": {
       "file": "mold__figurine.pmesh.gz",
-      "rawBytes": 54612,
-      "gzipBytes": 18788,
-      "triCount": 492,
-      "vertexCount": 386
+      "rawBytes": 64856,
+      "gzipBytes": 23184,
+      "triCount": 532,
+      "vertexCount": 486
+    },
+    "mold__box": {
+      "file": "mold__box.pmesh.gz",
+      "rawBytes": 90408,
+      "gzipBytes": 23590,
+      "triCount": 732,
+      "vertexCount": 743
     },
     "mold__bottle": {
       "file": "mold__bottle.pmesh.gz",
-      "rawBytes": 59824,
-      "gzipBytes": 17828,
-      "triCount": 460,
-      "vertexCount": 496
+      "rawBytes": 58184,
+      "gzipBytes": 19096,
+      "triCount": 476,
+      "vertexCount": 440
     },
     "mold__frame": {
       "file": "mold__frame.pmesh.gz",
-      "rawBytes": 51764,
-      "gzipBytes": 9232,
-      "triCount": 442,
-      "vertexCount": 391
+      "rawBytes": 56624,
+      "gzipBytes": 10346,
+      "triCount": 482,
+      "vertexCount": 429
     },
     "mold__jewelry": {
       "file": "mold__jewelry.pmesh.gz",
-      "rawBytes": 43568,
-      "gzipBytes": 9563,
-      "triCount": 360,
-      "vertexCount": 320
+      "rawBytes": 47796,
+      "gzipBytes": 11619,
+      "triCount": 396,
+      "vertexCount": 341
     },
     "mold__bead": {
       "file": "mold__bead.pmesh.gz",
-      "rawBytes": 41792,
-      "gzipBytes": 7579,
-      "triCount": 356,
-      "vertexCount": 304
+      "rawBytes": 51808,
+      "gzipBytes": 9386,
+      "triCount": 416,
+      "vertexCount": 383
     }
   },
   "molds": {
-    "box": "mold__box",
+    "solo": "mold__solo",
+    "riser": "mold__riser",
     "figurine": "mold__figurine",
+    "box": "mold__box",
     "bottle": "mold__bottle",
     "frame": "mold__frame",
     "jewelry": "mold__jewelry",
@@ -283,7 +306,7 @@
       "label": "第1层左格",
       "localPos": [
         -5,
-        0.1,
+        0.75,
         22
       ]
     },
@@ -292,7 +315,7 @@
       "label": "第1层右格",
       "localPos": [
         5,
-        0.1,
+        0.75,
         22
       ]
     },
@@ -301,7 +324,7 @@
       "label": "第2层左格",
       "localPos": [
         -5,
-        0.1,
+        0.75,
         15.5
       ]
     },
@@ -310,7 +333,7 @@
       "label": "第2层右格",
       "localPos": [
         5,
-        0.1,
+        0.75,
         15.5
       ]
     },
@@ -319,7 +342,7 @@
       "label": "第3层左格",
       "localPos": [
         -5,
-        0.1,
+        0.75,
         9
       ]
     },
@@ -328,7 +351,7 @@
       "label": "第3层右格",
       "localPos": [
         5,
-        0.1,
+        0.75,
         9
       ]
     },
@@ -337,7 +360,7 @@
       "label": "第4层左格",
       "localPos": [
         -5,
-        0.1,
+        0.75,
         2.5
       ]
     },
@@ -346,7 +369,7 @@
       "label": "第4层右格",
       "localPos": [
         5,
-        0.1,
+        0.75,
         2.5
       ]
     }
@@ -356,9 +379,11 @@
     "defaultWidth": 240,
     "defaultHeight": 208,
     "sceneBaseScale": 2,
-    "paletteColorCount": 92,
-    "totalTris": 41974,
-    "uniqueTris": 41380,
+    "paletteColorCount": 168,
+    "runtimePaletteColorCount": 180,
+    "totalTris": 55518,
+    "runtimeTotalTris": 61166,
+    "uniqueTris": 55112,
     "framingVol": {
       "w": 80,
       "l": 72,
@@ -380,7 +405,7 @@
           0.4998999834060669
         ],
         "yawOffset": 0,
-        "labelZh": "浅橡木拼缝地板与暖燕麦兔狐地毯",
+        "labelZh": "暖蜜橡木地板、双地毯与胡桃围边",
         "layer": "structure",
         "locked": true
       },
@@ -410,7 +435,7 @@
           3.499899983406067
         ],
         "yawOffset": 0,
-        "labelZh": "左后墙（宽幅低窗台大景窗）",
+        "labelZh": "左后墙（宽幅低窗台大景窗与罗马杆纱帘）",
         "layer": "structure",
         "hotspot": "window",
         "locked": true
@@ -468,28 +493,43 @@
       },
       {
         "id": 7,
-        "name": "desk-wall-board",
+        "name": "pegboard-perler",
         "kind": "sdf",
-        "meshKey": "room__desk-wall-board",
+        "meshKey": "room__pegboard-perler",
         "pos": [
           -31.799999999999997,
-          20,
-          16.099799966812135
+          17,
+          20.299799847602845
         ],
         "yawOffset": 0,
-        "labelZh": "洞洞板与毛毡板",
+        "labelZh": "白色磁吸洞洞板（冰箱贴与拼豆全览）",
         "layer": "wall-decor",
-        "hotspot": "computer-desk"
+        "hotspot": "pegboard-overview"
       },
       {
         "id": 8,
+        "name": "corkboard-notes",
+        "kind": "sdf",
+        "meshKey": "room__corkboard-notes",
+        "pos": [
+          -31.799999999999997,
+          23.8,
+          16.299799966812134
+        ],
+        "yawOffset": 0,
+        "labelZh": "彩色便利贴软木板（双人留言板）",
+        "layer": "wall-decor",
+        "hotspot": "message-board"
+      },
+      {
+        "id": 9,
         "name": "floating-bookshelf",
         "kind": "sdf",
         "meshKey": "room__floating-bookshelf",
         "pos": [
           -31.299999999999997,
           15.5,
-          25.099799966812135
+          25.499799966812134
         ],
         "yawOffset": 0,
         "labelZh": "顶层悬浮书架（互送书单）",
@@ -497,37 +537,37 @@
         "hotspot": "bookshelf"
       },
       {
-        "id": 9,
-        "name": "vanity-wall-shelves",
-        "kind": "sdf",
-        "meshKey": "room__vanity-wall-shelves",
-        "pos": [
-          4.5,
-          -27.8,
-          20.999799966812134
-        ],
-        "yawOffset": 0,
-        "labelZh": "梳妆台上方 2 层悬浮置物架",
-        "layer": "wall-decor",
-        "hotspot": "vanity"
-      },
-      {
         "id": 10,
-        "name": "map-and-photo-wall",
+        "name": "footprint-map-wall",
         "kind": "sdf",
-        "meshKey": "room__map-and-photo-wall",
+        "meshKey": "room__footprint-map-wall",
         "pos": [
-          18.2,
+          8.8,
           -28.8,
-          20.899799954891204
+          21.699799983408592
         ],
         "yawOffset": 0,
-        "labelZh": "6 城足迹画框地图与 2×3 照片墙",
+        "labelZh": "6 城足迹画框地图",
         "layer": "wall-decor",
         "hotspot": "travel-journal"
       },
       {
         "id": 11,
+        "name": "photo-grid-wall",
+        "kind": "sdf",
+        "meshKey": "room__photo-grid-wall",
+        "pos": [
+          22.5,
+          -27.8,
+          23.499800038337707
+        ],
+        "yawOffset": 0,
+        "labelZh": "2×3 拍立得照片墙",
+        "layer": "wall-decor",
+        "hotspot": "travel-journal"
+      },
+      {
+        "id": 12,
         "name": "l-desk",
         "kind": "sdf",
         "meshKey": "room__l-desk",
@@ -542,7 +582,7 @@
         "hotspot": "computer-desk"
       },
       {
-        "id": 12,
+        "id": 13,
         "name": "desk-chair",
         "kind": "sdf",
         "meshKey": "room__desk-chair",
@@ -552,31 +592,31 @@
           4.499799966812134
         ],
         "yawOffset": 0.3,
-        "labelZh": "奶油工学椅",
+        "labelZh": "淡雾蓝旋转工学椅",
         "layer": "furniture"
       },
       {
-        "id": 13,
+        "id": 14,
         "name": "cream-bed",
         "kind": "sdf",
         "meshKey": "room__cream-bed",
         "pos": [
-          -23.5,
+          -22.5,
           -7.8,
           4.499799966812134
         ],
         "yawOffset": 0,
-        "labelZh": "低矮雾霾蓝夏凉被双人床",
+        "labelZh": "暖色三明治天灰蓝双人床",
         "layer": "furniture",
         "hotspot": "bed"
       },
       {
-        "id": 14,
+        "id": 15,
         "name": "nightstand",
         "kind": "sdf",
         "meshKey": "room__nightstand",
         "pos": [
-          -29.3,
+          -28.8,
           -22.2,
           4.499799966812134
         ],
@@ -586,7 +626,7 @@
         "hotspot": "radio"
       },
       {
-        "id": 15,
+        "id": 16,
         "name": "display-cabinet",
         "kind": "sdf",
         "meshKey": "room__display-cabinet",
@@ -596,18 +636,18 @@
           3.499799966812134
         ],
         "yawOffset": 0,
-        "labelZh": "通顶双列 8 格灯带手办展示柜",
+        "labelZh": "精细双列 4×2 玻璃手办展示柜",
         "layer": "furniture",
         "hotspot": "display-cabinet"
       },
       {
-        "id": 16,
+        "id": 17,
         "name": "vanity-table",
         "kind": "sdf",
         "meshKey": "room__vanity-table",
         "pos": [
           8.8,
-          -25.6,
+          -25.1,
           6.499800086021423
         ],
         "yawOffset": 0,
@@ -616,7 +656,7 @@
         "hotspot": "vanity"
       },
       {
-        "id": 17,
+        "id": 18,
         "name": "retro-fridge",
         "kind": "sdf",
         "meshKey": "room__retro-fridge",
@@ -626,12 +666,12 @@
           3.499799966812134
         ],
         "yawOffset": 0,
-        "labelZh": "奶油白复古小冰箱",
+        "labelZh": "象牙奶白复古圆角小冰箱",
         "layer": "furniture",
         "hotspot": "fridge-food"
       },
       {
-        "id": 18,
+        "id": 19,
         "name": "dining-table",
         "kind": "sdf",
         "meshKey": "room__dining-table",
@@ -646,7 +686,7 @@
         "hotspot": "fridge-food"
       },
       {
-        "id": 19,
+        "id": 20,
         "name": "dining-chair-l",
         "kind": "sdf",
         "meshKey": "room__dining-chair-l",
@@ -660,7 +700,7 @@
         "layer": "furniture"
       },
       {
-        "id": 20,
+        "id": 21,
         "name": "dining-chair-r",
         "kind": "sdf",
         "meshKey": "room__dining-chair-l",
@@ -674,37 +714,37 @@
         "layer": "furniture"
       },
       {
-        "id": 21,
+        "id": 22,
         "name": "entry-bench-rack",
         "kind": "sdf",
         "meshKey": "room__entry-bench-rack",
         "pos": [
-          12,
-          24,
-          4.499799966812134
+          7,
+          22.8,
+          2.5969209522008896
         ],
         "yawOffset": 0,
-        "labelZh": "矮款浅橡木放包换鞋凳与短衣帽架",
-        "layer": "furniture",
-        "hotspot": "coat-rack"
-      },
-      {
-        "id": 22,
-        "name": "woven-basket",
-        "kind": "sdf",
-        "meshKey": "room__woven-basket",
-        "pos": [
-          20,
-          24.2,
-          3.499799966812134
-        ],
-        "yawOffset": -0.15,
-        "labelZh": "编织收纳筐（瑜伽垫与健身环）",
+        "labelZh": "放大版开放式 A 字浅木落地衣帽架",
         "layer": "furniture",
         "hotspot": "coat-rack"
       },
       {
         "id": 23,
+        "name": "woven-basket",
+        "kind": "sdf",
+        "meshKey": "room__woven-basket",
+        "pos": [
+          15.8,
+          24.4,
+          3.499799966812134
+        ],
+        "yawOffset": -0.15,
+        "labelZh": "编织杂物篮（瑜伽垫与红蓝健身环）",
+        "layer": "furniture",
+        "hotspot": "coat-rack"
+      },
+      {
+        "id": 24,
         "name": "desk-monitor",
         "kind": "sdf",
         "meshKey": "room__desk-monitor",
@@ -714,12 +754,12 @@
           10.999799966812134
         ],
         "yawOffset": 0,
-        "labelZh": "电脑与屏幕挂灯（聊天记录）",
+        "labelZh": "彩色像素聊天窗口电脑",
         "layer": "prop",
         "hotspot": "computer-desk"
       },
       {
-        "id": 24,
+        "id": 25,
         "name": "desk-switch-set",
         "kind": "sdf",
         "meshKey": "room__desk-switch-set",
@@ -734,7 +774,7 @@
         "hotspot": "computer-desk"
       },
       {
-        "id": 25,
+        "id": 26,
         "name": "travel-journal",
         "kind": "sdf",
         "meshKey": "room__travel-journal",
@@ -749,7 +789,7 @@
         "hotspot": "travel-journal"
       },
       {
-        "id": 26,
+        "id": 27,
         "name": "windowsill-decor",
         "kind": "sdf",
         "meshKey": "room__windowsill-decor",
@@ -764,44 +804,44 @@
         "hotspot": "window"
       },
       {
-        "id": 27,
+        "id": 28,
         "name": "bed-plushies",
         "kind": "sdf",
         "meshKey": "room__bed-plushies",
         "pos": [
           -27.4,
           -7.8,
-          7.948635601997376
+          7.96298828125
         ],
         "yawOffset": 0,
-        "labelZh": "床上小兔与小狐狸玩偶",
+        "labelZh": "床上白兔与橘狐毛绒玩偶",
         "layer": "prop",
         "hotspot": "bed"
       },
       {
-        "id": 28,
+        "id": 29,
         "name": "retro-radio",
         "kind": "sdf",
         "meshKey": "room__retro-radio",
         "pos": [
           -28.9,
           -23.8,
-          9.111052250862121
+          9.004853129386902
         ],
         "yawOffset": 0.15,
-        "labelZh": "床头复古小收音机",
+        "labelZh": "床头复古迷你收音机",
         "layer": "prop",
         "hotspot": "radio"
       },
       {
-        "id": 29,
+        "id": 30,
         "name": "night-lamp",
         "kind": "sdf",
         "meshKey": "room__night-lamp",
         "pos": [
           -28.6,
           -19.8,
-          9.099799966812133
+          8.999799966812134
         ],
         "yawOffset": 0,
         "labelZh": "床头球形暖光夜灯",
@@ -809,7 +849,7 @@
         "hotspot": "radio"
       },
       {
-        "id": 30,
+        "id": 31,
         "name": "vanity-jewelry",
         "kind": "sdf",
         "meshKey": "room__vanity-jewelry",
@@ -824,54 +864,40 @@
         "hotspot": "vanity"
       },
       {
-        "id": 31,
-        "name": "table-flowers",
+        "id": 32,
+        "name": "kraft-bouquet",
         "kind": "sdf",
-        "meshKey": "room__table-flowers",
+        "meshKey": "room__kraft-bouquet",
         "pos": [
-          21.5,
-          2.6,
-          9.90479998299852
+          24.3,
+          11,
+          3.139771521091461
         ],
         "yawOffset": 0,
-        "labelZh": "餐桌鲜花花瓶（鲜花彩蛋）",
+        "labelZh": "牛皮纸彩色手捧花（鲜花彩蛋）",
         "layer": "prop",
         "hotspot": "flowers"
       },
       {
-        "id": 32,
+        "id": 33,
         "name": "table-treats",
         "kind": "sdf",
         "meshKey": "room__table-treats",
         "pos": [
-          22,
-          5.4,
+          21.5,
+          4,
           9.904799983464182
         ],
         "yawOffset": 0,
-        "labelZh": "餐桌小甜点与茶杯",
+        "labelZh": "餐桌草莓小蛋糕与双茶杯",
         "layer": "prop",
         "hotspot": "fridge-food"
-      },
-      {
-        "id": 33,
-        "name": "plant-fridge",
-        "kind": "sdf",
-        "meshKey": "room__plant-fridge",
-        "pos": [
-          24.8,
-          -24.4,
-          19.999799966812134
-        ],
-        "yawOffset": 0.3,
-        "labelZh": "冰箱顶极小精致盆栽",
-        "layer": "prop"
       },
       {
         "id": 34,
         "name": "plant-desk",
         "kind": "sdf",
-        "meshKey": "room__plant-fridge",
+        "meshKey": "room__plant-desk",
         "pos": [
           -29.8,
           24.2,
