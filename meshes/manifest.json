@@ -1,24 +1,24 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T09:42:00.642Z",
+  "generatedAt": "2026-12-30T10:57:55.756Z",
   "meshes": {
     "room__bedroom-floor": {
       "file": "room__bedroom-floor.pmesh.gz",
-      "rawBytes": 354060,
-      "gzipBytes": 57682,
-      "triCount": 3712,
-      "vertexCount": 2061
+      "rawBytes": 355892,
+      "gzipBytes": 57926,
+      "triCount": 3704,
+      "vertexCount": 2054
     },
     "room__wall-north": {
       "file": "room__wall-north.pmesh.gz",
-      "rawBytes": 125512,
-      "gzipBytes": 22594,
+      "rawBytes": 125520,
+      "gzipBytes": 22598,
       "triCount": 1102,
       "vertexCount": 742
     },
     "room__wall-west": {
       "file": "room__wall-west.pmesh.gz",
-      "rawBytes": 568008,
+      "rawBytes": 567996,
       "gzipBytes": 115677,
       "triCount": 5538,
       "vertexCount": 4111
@@ -26,266 +26,266 @@
     "room__window-view-night": {
       "file": "room__window-view-night.pmesh.gz",
       "rawBytes": 37004,
-      "gzipBytes": 7229,
+      "gzipBytes": 7236,
       "triCount": 164,
       "vertexCount": 136
     },
     "room__window-view-sunset": {
       "file": "room__window-view-sunset.pmesh.gz",
       "rawBytes": 37008,
-      "gzipBytes": 7203,
+      "gzipBytes": 7212,
       "triCount": 164,
       "vertexCount": 136
     },
     "room__window-view-day": {
       "file": "room__window-view-day.pmesh.gz",
       "rawBytes": 36992,
-      "gzipBytes": 7199,
+      "gzipBytes": 7200,
       "triCount": 164,
       "vertexCount": 136
     },
     "room__pegboard-perler": {
       "file": "room__pegboard-perler.pmesh.gz",
-      "rawBytes": 112900,
-      "gzipBytes": 21048,
-      "triCount": 920,
-      "vertexCount": 712
+      "rawBytes": 97504,
+      "gzipBytes": 17544,
+      "triCount": 782,
+      "vertexCount": 587
     },
     "room__corkboard-notes": {
       "file": "room__corkboard-notes.pmesh.gz",
       "rawBytes": 113952,
-      "gzipBytes": 21656,
+      "gzipBytes": 21658,
       "triCount": 876,
       "vertexCount": 722
     },
     "room__floating-bookshelf": {
       "file": "room__floating-bookshelf.pmesh.gz",
-      "rawBytes": 165484,
-      "gzipBytes": 39422,
+      "rawBytes": 165480,
+      "gzipBytes": 39416,
       "triCount": 1428,
       "vertexCount": 1094
     },
     "room__footprint-map-wall": {
       "file": "room__footprint-map-wall.pmesh.gz",
       "rawBytes": 65284,
-      "gzipBytes": 11818,
+      "gzipBytes": 11823,
       "triCount": 454,
       "vertexCount": 347
     },
     "room__photo-grid-wall": {
       "file": "room__photo-grid-wall.pmesh.gz",
-      "rawBytes": 156808,
-      "gzipBytes": 30899,
+      "rawBytes": 156804,
+      "gzipBytes": 30902,
       "triCount": 1128,
       "vertexCount": 1144
     },
     "room__l-desk": {
       "file": "room__l-desk.pmesh.gz",
       "rawBytes": 133396,
-      "gzipBytes": 27852,
+      "gzipBytes": 27856,
       "triCount": 1112,
       "vertexCount": 854
     },
     "room__desk-chair": {
       "file": "room__desk-chair.pmesh.gz",
       "rawBytes": 117668,
-      "gzipBytes": 26285,
+      "gzipBytes": 26288,
       "triCount": 944,
       "vertexCount": 768
     },
     "room__cream-bed": {
       "file": "room__cream-bed.pmesh.gz",
-      "rawBytes": 671476,
-      "gzipBytes": 129274,
-      "triCount": 6704,
-      "vertexCount": 4930
+      "rawBytes": 698448,
+      "gzipBytes": 133293,
+      "triCount": 6882,
+      "vertexCount": 5175
     },
     "room__nightstand": {
       "file": "room__nightstand.pmesh.gz",
-      "rawBytes": 135564,
-      "gzipBytes": 24687,
+      "rawBytes": 135560,
+      "gzipBytes": 24691,
       "triCount": 1106,
       "vertexCount": 893
     },
     "room__display-cabinet": {
       "file": "room__display-cabinet.pmesh.gz",
-      "rawBytes": 746888,
-      "gzipBytes": 162141,
-      "triCount": 7172,
-      "vertexCount": 5494
+      "rawBytes": 761228,
+      "gzipBytes": 167197,
+      "triCount": 7314,
+      "vertexCount": 5607
     },
     "room__vanity-table": {
       "file": "room__vanity-table.pmesh.gz",
-      "rawBytes": 280036,
-      "gzipBytes": 69079,
+      "rawBytes": 280028,
+      "gzipBytes": 69077,
       "triCount": 2520,
       "vertexCount": 2012
     },
     "room__retro-fridge": {
       "file": "room__retro-fridge.pmesh.gz",
-      "rawBytes": 348000,
-      "gzipBytes": 57975,
-      "triCount": 3458,
-      "vertexCount": 2439
+      "rawBytes": 347224,
+      "gzipBytes": 57842,
+      "triCount": 3460,
+      "vertexCount": 2433
     },
     "room__dining-table": {
       "file": "room__dining-table.pmesh.gz",
-      "rawBytes": 176800,
-      "gzipBytes": 51865,
+      "rawBytes": 176792,
+      "gzipBytes": 51863,
       "triCount": 1654,
       "vertexCount": 1169
     },
     "room__dining-chair-l": {
       "file": "room__dining-chair-l.pmesh.gz",
-      "rawBytes": 64068,
-      "gzipBytes": 14629,
+      "rawBytes": 64064,
+      "gzipBytes": 14642,
       "triCount": 406,
       "vertexCount": 347
     },
     "room__entry-bench-rack": {
       "file": "room__entry-bench-rack.pmesh.gz",
-      "rawBytes": 584984,
-      "gzipBytes": 147203,
-      "triCount": 5484,
-      "vertexCount": 4393
+      "rawBytes": 592984,
+      "gzipBytes": 155100,
+      "triCount": 5550,
+      "vertexCount": 4468
     },
     "room__woven-basket": {
       "file": "room__woven-basket.pmesh.gz",
-      "rawBytes": 228732,
-      "gzipBytes": 72339,
-      "triCount": 1962,
-      "vertexCount": 1684
+      "rawBytes": 224344,
+      "gzipBytes": 73358,
+      "triCount": 1900,
+      "vertexCount": 1675
     },
     "room__desk-monitor": {
       "file": "room__desk-monitor.pmesh.gz",
-      "rawBytes": 158740,
-      "gzipBytes": 31835,
+      "rawBytes": 158736,
+      "gzipBytes": 31837,
       "triCount": 1296,
       "vertexCount": 1114
     },
     "room__desk-switch-set": {
       "file": "room__desk-switch-set.pmesh.gz",
-      "rawBytes": 94364,
-      "gzipBytes": 18337,
+      "rawBytes": 94360,
+      "gzipBytes": 18342,
       "triCount": 668,
       "vertexCount": 610
     },
     "room__travel-journal": {
       "file": "room__travel-journal.pmesh.gz",
-      "rawBytes": 68924,
-      "gzipBytes": 12859,
+      "rawBytes": 68920,
+      "gzipBytes": 12863,
       "triCount": 420,
       "vertexCount": 406
     },
     "room__windowsill-decor": {
       "file": "room__windowsill-decor.pmesh.gz",
-      "rawBytes": 60896,
-      "gzipBytes": 21450,
+      "rawBytes": 60892,
+      "gzipBytes": 21455,
       "triCount": 608,
       "vertexCount": 392
     },
     "room__bed-plushies": {
       "file": "room__bed-plushies.pmesh.gz",
-      "rawBytes": 89752,
-      "gzipBytes": 32900,
-      "triCount": 680,
-      "vertexCount": 506
+      "rawBytes": 93492,
+      "gzipBytes": 35306,
+      "triCount": 720,
+      "vertexCount": 525
     },
     "room__retro-radio": {
       "file": "room__retro-radio.pmesh.gz",
       "rawBytes": 99060,
-      "gzipBytes": 26005,
+      "gzipBytes": 25983,
       "triCount": 678,
       "vertexCount": 615
     },
     "room__night-lamp": {
       "file": "room__night-lamp.pmesh.gz",
-      "rawBytes": 59616,
-      "gzipBytes": 18214,
+      "rawBytes": 59608,
+      "gzipBytes": 18210,
       "triCount": 432,
       "vertexCount": 282
     },
     "room__vanity-jewelry": {
       "file": "room__vanity-jewelry.pmesh.gz",
-      "rawBytes": 87652,
-      "gzipBytes": 22208,
+      "rawBytes": 87648,
+      "gzipBytes": 22215,
       "triCount": 604,
       "vertexCount": 545
     },
     "room__kraft-bouquet": {
       "file": "room__kraft-bouquet.pmesh.gz",
-      "rawBytes": 146332,
-      "gzipBytes": 61392,
-      "triCount": 1178,
-      "vertexCount": 970
+      "rawBytes": 141268,
+      "gzipBytes": 59587,
+      "triCount": 1164,
+      "vertexCount": 893
     },
     "room__table-treats": {
       "file": "room__table-treats.pmesh.gz",
-      "rawBytes": 88412,
-      "gzipBytes": 29805,
+      "rawBytes": 88408,
+      "gzipBytes": 29813,
       "triCount": 516,
       "vertexCount": 617
     },
     "room__plant-desk": {
       "file": "room__plant-desk.pmesh.gz",
-      "rawBytes": 35608,
-      "gzipBytes": 11250,
+      "rawBytes": 35612,
+      "gzipBytes": 11254,
       "triCount": 188,
       "vertexCount": 303
     },
     "mold__solo": {
       "file": "mold__solo.pmesh.gz",
-      "rawBytes": 88044,
-      "gzipBytes": 33064,
-      "triCount": 652,
-      "vertexCount": 730
+      "rawBytes": 101756,
+      "gzipBytes": 38942,
+      "triCount": 812,
+      "vertexCount": 821
     },
     "mold__riser": {
       "file": "mold__riser.pmesh.gz",
-      "rawBytes": 107176,
-      "gzipBytes": 36691,
-      "triCount": 946,
-      "vertexCount": 795
+      "rawBytes": 117332,
+      "gzipBytes": 38791,
+      "triCount": 1084,
+      "vertexCount": 860
     },
     "mold__figurine": {
       "file": "mold__figurine.pmesh.gz",
       "rawBytes": 64856,
-      "gzipBytes": 23184,
+      "gzipBytes": 23176,
       "triCount": 532,
       "vertexCount": 486
     },
     "mold__box": {
       "file": "mold__box.pmesh.gz",
-      "rawBytes": 90408,
-      "gzipBytes": 23590,
+      "rawBytes": 90412,
+      "gzipBytes": 23592,
       "triCount": 732,
       "vertexCount": 743
     },
     "mold__bottle": {
       "file": "mold__bottle.pmesh.gz",
       "rawBytes": 58184,
-      "gzipBytes": 19096,
+      "gzipBytes": 19099,
       "triCount": 476,
       "vertexCount": 440
     },
     "mold__frame": {
       "file": "mold__frame.pmesh.gz",
-      "rawBytes": 56624,
+      "rawBytes": 56628,
       "gzipBytes": 10346,
       "triCount": 482,
       "vertexCount": 429
     },
     "mold__jewelry": {
       "file": "mold__jewelry.pmesh.gz",
-      "rawBytes": 47796,
-      "gzipBytes": 11619,
+      "rawBytes": 47792,
+      "gzipBytes": 11612,
       "triCount": 396,
       "vertexCount": 341
     },
     "mold__bead": {
       "file": "mold__bead.pmesh.gz",
-      "rawBytes": 51808,
-      "gzipBytes": 9386,
+      "rawBytes": 51796,
+      "gzipBytes": 9373,
       "triCount": 416,
       "vertexCount": 383
     }
@@ -381,9 +381,9 @@
     "sceneBaseScale": 2,
     "paletteColorCount": 168,
     "runtimePaletteColorCount": 180,
-    "totalTris": 55518,
-    "runtimeTotalTris": 61166,
-    "uniqueTris": 55112,
+    "totalTris": 55724,
+    "runtimeTotalTris": 62288,
+    "uniqueTris": 55318,
     "framingVol": {
       "w": 80,
       "l": 72,
@@ -498,8 +498,8 @@
         "meshKey": "room__pegboard-perler",
         "pos": [
           -31.799999999999997,
-          17,
-          20.299799847602845
+          13,
+          19.299800086021424
         ],
         "yawOffset": 0,
         "labelZh": "白色磁吸洞洞板（冰箱贴与拼豆全览）",
@@ -601,7 +601,7 @@
         "kind": "sdf",
         "meshKey": "room__cream-bed",
         "pos": [
-          -22.5,
+          -23,
           -7.8,
           4.499799966812134
         ],
@@ -719,12 +719,12 @@
         "kind": "sdf",
         "meshKey": "room__entry-bench-rack",
         "pos": [
-          7,
+          4.5,
           22.8,
-          2.5969209522008896
+          2.579257421195507
         ],
         "yawOffset": 0,
-        "labelZh": "放大版开放式 A 字浅木落地衣帽架",
+        "labelZh": "高挑开放式 A 字浅原木落地衣帽架",
         "layer": "furniture",
         "hotspot": "coat-rack"
       },
@@ -734,12 +734,12 @@
         "kind": "sdf",
         "meshKey": "room__woven-basket",
         "pos": [
-          15.8,
+          13.8,
           24.4,
           3.499799966812134
         ],
         "yawOffset": -0.15,
-        "labelZh": "编织杂物篮（瑜伽垫与红蓝健身环）",
+        "labelZh": "深棕藤编杂物篮（瑜伽垫与红蓝健身环）",
         "layer": "furniture",
         "hotspot": "coat-rack"
       },
@@ -811,7 +811,7 @@
         "pos": [
           -27.4,
           -7.8,
-          7.96298828125
+          7.945936584472657
         ],
         "yawOffset": 0,
         "labelZh": "床上白兔与橘狐毛绒玩偶",
@@ -869,9 +869,9 @@
         "kind": "sdf",
         "meshKey": "room__kraft-bouquet",
         "pos": [
-          24.3,
-          11,
-          3.139771521091461
+          27.7,
+          8.7,
+          3.5994114875793457
         ],
         "yawOffset": 0,
         "labelZh": "牛皮纸彩色手捧花（鲜花彩蛋）",
