@@ -315,7 +315,8 @@
       }
       #toast.show { opacity: 1; }
     </style>
-    <script type="module" crossorigin src="./assets/index-CsADts1J.js"></script>
+    <script type="module" crossorigin src="./assets/index-Y0oAyKAD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-it6OGoUy.css">
   </head>
   <body>
     <div id="app">
@@ -330,6 +331,7 @@
           <span class="brand-title">像素纪念卧室</span>
         </div>
         <div class="top-actions">
+          <button id="sync-badge" class="sync-pill" type="button" title="云端同步状态"></button>
           <button id="ambient-btn" class="pill-btn" type="button" title="点击或点观景窗循环切换白昼/黄昏/雪夜">雪夜</button>
           <button id="vault-btn" class="pill-btn" type="button">口令/同步</button>
         </div>
@@ -337,16 +339,28 @@
 
       <div id="perf-pill" class="glass debug-only">
         <div id="perf-text"></div>
-        <label style="display:inline-flex;align-items:center;gap:6px;margin-top:5px;color:var(--ink-soft);">
-          拖拽策略：
-          <select id="drag-strategy" class="field" style="width:auto;padding:2px 6px;font-size:11px;">
-            <option value="keep-res-no-shadow" selected>保分辨率仅关阴影 (推荐)</option>
-            <option value="downscale-1x">降 1.0× 关阴影</option>
-            <option value="off">全质量满血</option>
-          </select>
-        </label>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:5px;color:var(--ink-soft);">
+          <label style="display:inline-flex;align-items:center;gap:5px;">
+            拖拽策略：
+            <select id="drag-strategy" class="field" style="width:auto;padding:2px 6px;font-size:11px;">
+              <option value="keep-res-no-shadow" selected>保分辨率仅关阴影 (推荐)</option>
+              <option value="downscale-1x">降 1.0× 关阴影</option>
+              <option value="off">全质量满血</option>
+            </select>
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:4px;cursor:pointer;">
+            <input id="invert-drag-toggle" type="checkbox" checked />
+            反转水平拖拽
+          </label>
+        </div>
       </div>
       <div id="toast" class="glass-strong" role="status"></div>
+
+      <!-- 极简右下角悬浮「总览仓库」入口 -->
+      <button id="warehouse-fab" type="button" title="搜索与浏览全屋全部纪念物品">📦 仓库</button>
+
+      <!-- 床头复古收音机底部极简悬浮播放条 -->
+      <aside id="radio-bar" aria-label="复古收音机播放条"></aside>
 
       <!-- 底部控制坞（已移除自动藏墙按钮，保留三档手动像素密度 + 缩放 + 重置） -->
       <nav id="dock" class="glass" aria-label="视图控制">
