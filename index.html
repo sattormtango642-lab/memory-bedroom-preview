@@ -315,7 +315,7 @@
       }
       #toast.show { opacity: 1; }
     </style>
-    <script type="module" crossorigin src="./assets/index-b2gjhuiu.js"></script>
+    <script type="module" crossorigin src="./assets/index-amJ3FTP_.js"></script>
   </head>
   <body>
     <div id="app">
@@ -335,7 +335,12 @@
         </div>
       </header>
 
-      <div id="perf-pill" class="glass debug-only"></div>
+      <div id="perf-pill" class="glass debug-only">
+        <div id="perf-text"></div>
+        <label style="display:inline-flex;align-items:center;gap:5px;margin-top:4px;cursor:pointer;color:var(--ink-soft);">
+          <input id="draft-toggle" type="checkbox" /> 拖拽时降为 1.0×（默认关闭，实测真实密度旋转）
+        </label>
+      </div>
       <div id="toast" class="glass-strong" role="status"></div>
 
       <!-- 底部控制坞（已移除自动藏墙按钮，保留三档手动像素密度 + 缩放 + 重置） -->

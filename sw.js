@@ -1,4 +1,4 @@
-const CACHE_NAME = 'memory-bedroom-v1';
+const CACHE_NAME = 'memory-bedroom-v3';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
